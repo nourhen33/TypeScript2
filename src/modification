@@ -1,0 +1,7 @@
+//installer les types TypeScript et React//
+npm install --save-dev typescript @types/react @types/react-dom
+// les fichiers en .ts ou .tsx//
+App.js en App.tsx
+//créer un fichier tsconfig.json//
+npx tsc --init
+//Ajout d'interfaces pour les props et l'état.
